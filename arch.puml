@@ -1,0 +1,44 @@
+```plantuml
+@startuml
+
+    node "Architecture" {
+        [cloud hosting]
+        [CI/CD pipeline]
+
+    node "security"{
+        [Access Control]
+        [Encryption]
+        [OAuth2/JWT]
+        [Audit]
+    }
+    node "frontend"{
+        [Nextjs]
+        [Redux Toolkit]
+        [Tailwind CSS]
+        [Markmap]
+        [NextAuthjs]
+    }
+    node "backend"{
+        [Nestjs]
+        [Prisma ORM]
+        [Postgres]
+        [Redis]
+    }
+    node "integrations"{
+        [API Key Mgmt]
+        [Webhooks]
+    }
+
+    [Encryption] --> [Postgres]: Data Protection
+    [Audit] --> [Nestjs]: Logging
+    [Nextjs] -->[Nestjs]: API
+    [OAuth2/JWT] --> [NextAuthjs]: User Auth
+    [Access Control] --> [NextAuthjs]: Role Mgmt
+    [Webhooks] --> [Nestjs]: External Integrations
+    [API Key Mgmt] --> [Nestjs]: Secure Access
+    [Prisma ORM] --> [Postgres]: DB Queries
+    [Nestjs] --> [Redis]: Caching
+    [Nestjs] --> [Prisma ORM]: DB Queries
+    }
+@enduml
+```

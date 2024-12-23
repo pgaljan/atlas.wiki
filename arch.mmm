@@ -1,0 +1,94 @@
+```mermaid
+    architecture-beta
+        group security(logos:aws-shield)[security]
+        group frontend(logos:react)[frontend]
+        group backend(logos:nestjs)[backend]
+        group integration(logos:nestjs)[integration]
+        group infrastructure(logos:aws)[infrastructure]
+
+        service infra(logos:aws-lightsail)[infrastructure] in infrastructure
+        service pipeline(logos:aws-codepipeline)[CICD pipeline] in infrastructure
+
+        service accessControl("RBAC")[Access Control] in security
+        service encryption("encryption")[encryption] in security
+        service Oauth2(logos:aws-cognito)[OAuth2 JWT] in security
+
+        service feframework(logos:nextjs)[Nextjs] in frontend
+        service redux(logos:redux)[Redux Toolkit] in frontend
+        service tailwindCSS(logos:tailwindcss)[Tailwind CSS] in frontend
+        service markmap("Markmap")[Markmap] in frontend
+        service NextAuth("NextAuth")[NextAuth js] in frontend
+
+        service api("api-mgmt")[API Management] in integration
+        service webhook(logos:webhooks)[webhooks] in integration
+
+        service beframework(logos:nestjs)[Nestjs] in backend
+        service orm(logos:prisma)[Prisma ORM] in backend
+        service database(logos:postgresql)[PostGres] in backend
+        service cache(logos:redis)[redis] in backend
+
+        encryption:R --> L:database
+        accessControl:R --> L:NextAuth
+        Oauth2:R --> B:NextAuth
+
+```
+```mermaid
+    architecture-beta
+        group security(logos:aws-shield)[security]
+        group frontend(logos:react)[frontend]
+        group backend(logos:nestjs)[backend]
+        group integration(logos:nestjs)[integration]
+        group infrastructure(logos:aws)[infrastructure]
+
+        service infra(logos:aws-lightsail)[infrastructure]
+        service pipeline(logos:aws-codepipeline)[CICD pipeline]
+
+        service accessControl("RBAC")[Access Control]
+        service encryption("encryption")[encryption]
+        service Oauth2(logos:aws-cognito)[OAuth2 JWT]
+
+        service feframework(logos:nextjs)[Nextjs]
+        service redux(logos:redux)[Redux Toolkit]
+        service tailwindCSS(logos:tailwindcss)[Tailwind CSS]
+        service markmap("Markmap")[Markmap]
+        service NextAuth("NextAuth")[NextAuth js]
+
+        service api("api-mgmt")[API Management]
+        service webhook(logos:webhooks)[webhooks]
+
+        service beframework(logos:nestjs)[Nestjs]
+        service orm(logos:prisma)[Prisma ORM]
+        service database(logos:postgresql)[PostGres]
+        service cache(logos:redis)[redis]
+
+        encryption:R --> L:database
+        accessControl:R --> L:NextAuth
+        Oauth2:R --> B:NextAuth
+
+```
+
+
+```mermaid
+stateDiagram-v2
+    
+    state infrastrcture {
+    host: Cloud Hosting
+    pipe: CICD Pipeline
+    }
+
+    state security {
+        encryption
+        audit
+        RBAC
+        Oauth2/JWT
+    }
+
+    state frontend{
+        css: Tailwind CSS
+        Redux: Redux Toolkit
+        render: Markmap
+        auth: NextAuth
+        next: Next.js
+    }
+```
+
