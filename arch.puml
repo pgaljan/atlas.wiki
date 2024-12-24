@@ -12,14 +12,22 @@
         [Audit]
     }
     node "frontend"{
+        node "renderers"{
+            [Markmap]
+            [tlDraw]
+        }
         [Nextjs]
         [Redux Toolkit]
         [Tailwind CSS]
-        [Markmap]
         [NextAuthjs]
+        node "editors"{
+        [markedjs]
+        [LaTeX.js]
+        [hugeRTE]
+        }
     }
     node "backend"{
-        [Nestjs]
+        [Nestdsfajs]
         [Prisma ORM]
         [Postgres]
         [Redis]
