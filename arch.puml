@@ -27,7 +27,7 @@
         }
     }
     node "backend"{
-        [Nestdsfajs]
+        [Nestjs]
         [Prisma ORM]
         [Postgres]
         [Redis]
