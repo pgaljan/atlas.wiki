@@ -2,8 +2,10 @@
 @startuml
 
     node "Architecture" {
-        [cloud hosting]
-        [CI/CD pipeline]
+        node "infrastructure"{
+            [cloud hosting]
+            [CI/CD pipeline]
+            }
 
     node "security"{
         [Access Control]
