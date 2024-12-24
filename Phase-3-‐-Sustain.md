@@ -14,7 +14,7 @@
 | Import from Excel[🅿️](./drawio/phase1.png)  | ✅ | ✅ | ✅ | ✅ |
 | Export to html, md[🅿️](./drawio/phase1.png) | ✅ | ✅ | ✅ | ✅ |
 |**Document Editing**   |
-| Math Typesetting (KaTeX)[🖼️](./drawio/katex.png)|  | ✅ | ✅ | ✅ |
+| Math Typesetting (LaTeX)[🖼️](https://latex.js.org/playground.html)|  | ✅ | ✅ | ✅ |
 | File/Image Hosting |  |  | ✅ | ✅ |
 | AI Assistant |  |  | ✅ | ✅ |
 | Full Document Formatting |  |  | ✅ | ✅ | 

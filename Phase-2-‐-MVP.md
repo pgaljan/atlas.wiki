@@ -14,7 +14,7 @@
 | Passwordless login[🖼️](./drawio/login.png) | ✅ | ✅ | ✅ | ✅ |
 | Email-Based Support  | ✅ | ✅ | ✅ | ✅ |
 |**Record Editing**   |
-| Math Typesetting (KaTeX)[🖼️](./drawio/katex.png)|  | ✅ | ✅ | ✅ |
+| Math Typesetting (LaTeX)[🖼️](https://latex.js.org/playground.html)|  | ✅ | ✅ | ✅ |
 | File/Image Hosting[🅿️](./drawio/phase1.png) |  |  | ✅ | ✅ |
 | AI Assistant[🖼️](./drawio/genai.png) |  |  | ✅ | ✅ |
 | Full Document Formatting[🖼️](./drawio/hugerte.png) |  |  | ✅ | ✅ | 
