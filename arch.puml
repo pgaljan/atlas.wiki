@@ -22,10 +22,11 @@
         [Redux Toolkit]
         [Tailwind CSS]
         [NextAuthjs]
+        
         node "editors"{
-        [markedjs]
+        [quill]
         [LaTeX.js]
-        [hugeRTE]
+        [vscode]
         }
     }
     node "backend"{
